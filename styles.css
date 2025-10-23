@@ -1,0 +1,77 @@
+/* Two Rocks Consulting Website Styles */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #fff8e7;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+h1 {
+    color: #b48a00;
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #444;
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #b48a00;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #b48a00;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 15px;
+}
+
+.contact-button:hover {
+    background-color: #d4a017;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fafafa;
+    color: #777;
+    font-size: 0.9em;
+    border-top: 1px solid #eee;
+}
+
+/* Mobile-friendly adjustments */
+@media (max-width: 600px) {
+    header {
+        padding: 40px 10px;
+    }
+    section {
+        padding: 30px 15px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+}
